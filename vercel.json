@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/admin/user/process-downgrades",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
